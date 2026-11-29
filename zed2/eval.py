@@ -13,7 +13,7 @@ CAMERA_ANGLE_DEG = 44.0
 # Yoloのrunsの中のptファイルを呼び出す
 # このファイルがあるフォルダからの相対パス
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-model = YOLO(os.path.join(BASE_DIR, "runs", "detect", "train-8", "weights", "best.pt"))
+model = YOLO(os.path.join(BASE_DIR, "runs", "detect", "train", "weights", "best.pt"))
 
 zed = sl.Camera()
 init_params = sl.InitParameters()

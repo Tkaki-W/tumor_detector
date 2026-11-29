@@ -30,6 +30,10 @@ init_params.coordinate_system = sl.COORDINATE_SYSTEM.IMAGE
 if zed.open(init_params) != sl.ERROR_CODE.SUCCESS:
     raise RuntimeError("ZED2を開けませんでした")
 
+# 露出（0〜100）。実行中に '-' で暗く、'=' で明るくできる
+exposure = 50
+zed.set_camera_settings(sl.VIDEO_SETTINGS.EXPOSURE, exposure)
+
 runtime_params = sl.RuntimeParameters()
 image_zed = sl.Mat()
 depth_zed = sl.Mat()
@@ -79,7 +83,7 @@ def get_3d_pt(px, py):
 window_name = "Phantom Position from ArUco (Resizable)"
 cv2.namedWindow(window_name, cv2.WINDOW_NORMAL)
 
-print("マーカー基準の位置検出モード: 開始 ('q'キーで終了)")
+print("マーカー基準の位置検出モード: 開始 ('q'キーで終了, '-'/'='キーで暗く/明るく)")
 
 try:
     while True:
@@ -151,8 +155,17 @@ try:
                       f"(距離 {dist_mm:.1f}mm)")
 
         cv2.imshow(window_name, color_image)
-        if cv2.waitKey(1) == ord('q'):
+        key = cv2.waitKey(1)
+        if key == ord('q'):
             break
+        elif key == ord('-'):
+            exposure = max(0, exposure - 5)
+            zed.set_camera_settings(sl.VIDEO_SETTINGS.EXPOSURE, exposure)
+            print(f"露出: {exposure}")
+        elif key == ord('='):
+            exposure = min(100, exposure + 5)
+            zed.set_camera_settings(sl.VIDEO_SETTINGS.EXPOSURE, exposure)
+            print(f"露出: {exposure}")
 
 finally:
     zed.close()
