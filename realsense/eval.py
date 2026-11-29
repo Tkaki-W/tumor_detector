@@ -13,7 +13,8 @@ CAMERA_ANGLE_DEG = 44.0
 # Yoloのrunsの中のptファイルを呼び出す
 # このファイルがあるフォルダからの相対パス
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-model = YOLO(os.path.join(BASE_DIR, "runs", "detect", "train-8", "weights", "best.pt"))
+# 楕円(OBB)モデル。旧の矩形モデルは runs/detect/train-8/weights/best.pt
+model = YOLO(os.path.join(BASE_DIR, "runs", "obb", "phantom_skin", "weights", "best.pt"))
 
 pipeline = rs.pipeline()
 config = rs.config()
@@ -59,10 +60,14 @@ try:
         
         #検出分の数だけ繰り返す
         for result in results:
-            for box in result.boxes:
-                # 枠の座標 (x1, y1, x2, y2)
+            if result.obb is None:
+                continue
+            for box in result.obb:
+                # 楕円 = OBBに内接する楕円 (中心, 幅, 高さ, 回転[rad])
+                ecx, ecy, ew, eh, er = map(float, box.xywhr[0])
+                cx, cy = int(round(ecx)), int(round(ecy))
+                # 文字の位置決め用に外接する軸平行の枠も求める
                 x1, y1, x2, y2 = map(int, box.xyxy[0])
-                cx, cy = (x1 + x2) // 2, (y1 + y2) // 2
                 
                 # --- 1. 3D座標の取得関数 ---
                 def get_3d_pt(px, py):
@@ -90,16 +95,14 @@ try:
                     res_e = get_3d_pt(ex, ey)
                     if res_e: edge_pts.append(res_e[0])
                 
-                # --- 2. 半径(mm)の計算 (枠のサイズベース + fx使用) ---
-                width_px = x2 - x1
-                height_px = y2 - y1
-                # 縦横平均からピクセル半径を算出
-                radius_px = (width_px) / 2
-                
+                # --- 2. 半径(mm)の計算 (楕円の長軸ベース + fx使用) ---
+                # 斜めから見ると円は潰れて楕円になるので、潰れていない長軸側を半径に使う
+                radius_px = max(ew, eh) / 2
+
                 if dist_center > 0:
                     # ピクセルから実寸(mm)への変換公式: (px * 距離) / fx
-                    # YOLOの枠が少し内側を通るため、1.15倍の補正をかけて調整
-                    radius_mm = (radius_px * dist_center * 1000 / fx) * 1.4
+                    # 楕円は輪郭に沿うので矩形時代の1.4倍補正は外した。ズレたら実測で再調整
+                    radius_mm = radius_px * dist_center * 1000 / fx
                 else:
                     radius_mm = 0
                 
@@ -114,11 +117,11 @@ try:
                 vertical_dist = pt_center[1] * np.sin(theta_rad) + pt_center[2] * np.cos(theta_rad)
 
                 # ラベル作成
-                cls = int(box.cls[0])
+                cls = int(box.cls)
                 cls_name = model.names[cls]
                 if cls_name == "ファントム":
                     cls_name = "Phantom"
-                conf = float(box.conf[0])
+                conf = float(box.conf)
                 line1 = f"{cls_name} ({conf:.2f})"
                 line2 = f"R: {radius_mm:.1f}mm Depth: {dist_center:.2f}m"
                 line3 = f"dx: {dx_mm:.1f}mm dy: {dy_mm:.1f}mm"
@@ -126,7 +129,7 @@ try:
                 
                 # 描画
                 color = (0, 255, 0)
-                cv2.rectangle(color_image, (x1, y1), (x2, y2), color, 2)
+                cv2.ellipse(color_image, ((ecx, ecy), (ew, eh), np.degrees(er)), color, 2)
                 cv2.putText(color_image, line1, (x1, y1 - 59), 
                             cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
                 """

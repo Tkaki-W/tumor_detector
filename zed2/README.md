@@ -94,6 +94,7 @@ $$
 - ZED SDK 5.5（CUDA 対応 GPU 必須）
 - Python + `ultralytics`, `pyzed`, `opencv-python`, `numpy`
 - ZED2 は画角が広く（横 約100°）ファントムが小さく写るため、YOLO の推論は `imgsz=1280` で行う
+- `visualize_3d.py` だけは HD2K（2208×1242, 15fps）・深度モード ULTRA（`depth_minimum_distance = 0.2`）・YOLO は `imgsz=960`（学習時の写り方に近づけるため。1920 だと腫瘍が大きく写りすぎて検出できない）。NEURAL 系は模様のないファントム表面を平滑化し、高さ 5 mm の腫瘍が 1 mm 以下に潰れるため。高さは腫瘍まわりのパッド上面に平面フィッティングした面を基準にする
 
 ```bash
 pip install ultralytics opencv-python numpy
