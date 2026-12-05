@@ -7,4 +7,6 @@ if __name__ == '__main__':
     BASE_DIR = os.path.dirname(os.path.abspath(__file__))
     model = YOLO(os.path.join(BASE_DIR, 'yolov8n.pt'))
     model.train(data=os.path.join(BASE_DIR, 'dataset.yaml'), epochs=100, imgsz=640,
+                # 露光のばらつき対策：学習中に明るさをランダムに変える
+                hsv_v=0.6,  # 明るさの変動幅（デフォルト0.4）
                 project=os.path.join(BASE_DIR, 'runs', 'detect'))
