@@ -106,6 +106,21 @@ try:
                 else:
                     radius_mm = 0
                 
+                # --- 長軸・短軸と傾き ---
+                # OBBの w は角度 er の方向、h はそれに直交する方向の辺
+                if ew >= eh:
+                    major_px, minor_px, major_ang = ew, eh, er
+                else:
+                    major_px, minor_px, major_ang = eh, ew, er + np.pi / 2
+                minor_ang = major_ang + np.pi / 2
+                major_mm = major_px * dist_center * 1000 / fx
+                minor_mm = minor_px * dist_center * 1000 / fx
+                # 真円を斜めから見ると 短軸/長軸 = cos(傾き) になるので、そこから傾きを逆算
+                # （カメラの視線に対する傾き。どちら向きに倒れているかは短軸の向き）
+                tilt_deg = np.degrees(np.arccos(np.clip(minor_px / major_px, 0.0, 1.0)))
+                # 短軸の向き：画像の右方向を0度、反時計回りを正（画像はy下向きなので符号反転）、0〜180度
+                minor_dir_deg = (-np.degrees(minor_ang)) % 180
+
                 # 写真中央（カメラ光軸）からのX方向、Y方向のズレ (実寸 mm)
                 # pt_center (X_c, Y_c, Z_c) の X_c, Y_c は光軸からのメートル単位の距離
                 dx_mm = pt_center[0] * 1000
@@ -126,7 +141,9 @@ try:
                 line2 = f"R: {radius_mm:.1f}mm Depth: {dist_center:.2f}m"
                 line3 = f"dx: {dx_mm:.1f}mm dy: {dy_mm:.1f}mm"
                 line4 = f"Z(vert): {vertical_dist:.3f}m"
-                
+                line5 = f"Long: {major_mm:.1f}mm Short: {minor_mm:.1f}mm"
+                line6 = f"Tilt: {tilt_deg:.1f}deg (short axis dir: {minor_dir_deg:.0f}deg)"
+
                 # 描画
                 color = (0, 255, 0)
                 cv2.ellipse(color_image, ((ecx, ecy), (ew, eh), np.degrees(er)), color, 2)
@@ -138,9 +155,24 @@ try:
                 """
                 cv2.putText(color_image, line3, (x1, y1 - 25), 
                             cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
-                cv2.putText(color_image, line4, (x1, y1 - 8), 
+                cv2.putText(color_image, line4, (x1, y1 - 8),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
-                
+                # 長軸・短軸と傾きは枠の下に出す
+                cv2.putText(color_image, line5, (x1, y2 + 18),
+                            cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
+                cv2.putText(color_image, line6, (x1, y2 + 35),
+                            cv2.FONT_HERSHEY_SIMPLEX, 0.5, color, 2)
+
+                # 長軸（黄）と短軸（マゼンタ）の線を描く
+                for length_px, ang, axis_color in [(major_px, major_ang, (0, 255, 255)),
+                                                   (minor_px, minor_ang, (255, 0, 255))]:
+                    hx = length_px / 2 * np.cos(ang)
+                    hy = length_px / 2 * np.sin(ang)
+                    cv2.line(color_image,
+                             (int(round(ecx - hx)), int(round(ecy - hy))),
+                             (int(round(ecx + hx)), int(round(ecy + hy))),
+                             axis_color, 2)
+
                 # 中心点の可視化
                 cv2.circle(color_image, (cx, cy), 4, (255, 0, 0), -1)
 

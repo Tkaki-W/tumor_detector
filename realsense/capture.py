@@ -32,6 +32,13 @@ sensor.set_option(rs.option.enable_auto_exposure, 1)
 auto = True
 exp_max = int(sensor.get_option_range(rs.option.exposure).max)
 
+def set_clipped(option, value):
+    # 設定できる範囲に収めてから設定する（メタデータの値は範囲外のことがある）
+    r = sensor.get_option_range(option)
+    value = int(min(max(value, r.min), r.max))
+    sensor.set_option(option, value)
+    return value
+
 def on_exposure(value):
     sensor.set_option(rs.option.exposure, max(value, 1))
 
@@ -73,8 +80,8 @@ while True:
             if f.supports_frame_metadata(md.actual_exposure):
                 current = int(f.get_frame_metadata(md.actual_exposure))
             if f.supports_frame_metadata(md.gain_level):
-                sensor.set_option(rs.option.gain, f.get_frame_metadata(md.gain_level))
-            sensor.set_option(rs.option.exposure, current)
+                set_clipped(rs.option.gain, f.get_frame_metadata(md.gain_level))
+            current = set_clipped(rs.option.exposure, current)
             print(f"手動露光: exposure={current}, gain={int(sensor.get_option(rs.option.gain))}")
             cv2.createTrackbar("exposure", "capture", current, min(exp_max, max(current * 3, 100)), on_exposure)
     elif key == ord('q'):
