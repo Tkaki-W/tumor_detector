@@ -7,7 +7,7 @@
       <name>ファントム_皮膚状</name>
       <bugtracker></bugtracker>
       <created>2026-11-29 04:24:54.726896+00:00</created>
-      <updated>2026-11-29 05:29:34.315266+00:00</updated>
+      <updated>2026-12-05 06:54:34.719951+00:00</updated>
       <tasks>
         <task>
           <id>6</id>
@@ -36,6 +36,33 @@
           </owner>
           <assignee></assignee>
         </task>
+        <task>
+          <id>8</id>
+          <name>ファントム楕円</name>
+          <size>100</size>
+          <mode>annotation</mode>
+          <overlap>0</overlap>
+          <bugtracker></bugtracker>
+          <created>2026-12-05 06:23:49.346551+00:00</created>
+          <updated>2026-12-05 06:54:34.718781+00:00</updated>
+          <subset>default</subset>
+          <start_frame>0</start_frame>
+          <stop_frame>99</stop_frame>
+          <frame_filter></frame_filter>
+          <segments>
+            <segment>
+              <id>8</id>
+              <start>0</start>
+              <stop>99</stop>
+              <url>http://localhost:8080/api/projects/4/dataset/export/api/jobs/8</url>
+            </segment>
+          </segments>
+          <owner>
+            <username>T-kaki</username>
+            <email>takanoda2005@gmail.com</email>
+          </owner>
+          <assignee></assignee>
+        </task>
       </tasks>
       <subsets>default</subsets>
       <owner>
@@ -53,7 +80,7 @@
         </label>
       </labels>
     </project>
-    <dumped>2026-11-29 05:52:55.869128+00:00</dumped>
+    <dumped>2026-12-05 06:55:25.426810+00:00</dumped>
   </meta>
   <image id="0" name="img_0000.jpg" subset="default" task_id="6" width="640" height="480">
     <ellipse label="ファントム" source="manual" occluded="0" cx="310.43" cy="177.71" rx="9.90" ry="9.90" z_order="0">
@@ -457,6 +484,388 @@
   </image>
   <image id="100" name="img_0100.jpg" subset="default" task_id="6" width="640" height="480">
     <ellipse label="ファントム" source="manual" occluded="0" cx="384.46" cy="182.14" rx="9.41" ry="9.35" rotation="19.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="101" name="img_0101.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="334.96" cy="172.25" rx="12.69" ry="24.06" rotation="347.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="102" name="img_0102.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="336.57" cy="248.40" rx="13.54" ry="24.69" rotation="344.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="103" name="img_0103.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="150.54" cy="180.11" rx="10.59" ry="23.66" rotation="336.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="104" name="img_0104.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="327.70" cy="79.62" rx="11.56" ry="24.80" rotation="307.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="105" name="img_0105.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="236.17" cy="237.72" rx="9.69" ry="24.08" rotation="311.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="106" name="img_0106.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="191.21" cy="73.62" rx="11.72" ry="21.52" rotation="271.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="107" name="img_0107.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="147.55" cy="199.32" rx="20.89" ry="12.48" rotation="318.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="108" name="img_0108.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="259.31" cy="220.28" rx="12.38" ry="21.77" rotation="31.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="109" name="img_0109.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="234.40" cy="217.99" rx="15.41" ry="31.99" rotation="31.50" z_order="0">
+    </ellipse>
+  </image>
+  <image id="110" name="img_0110.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="144.57" cy="212.77" rx="15.79" ry="31.08" rotation="35.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="111" name="img_0111.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="316.14" cy="167.82" rx="31.31" ry="16.03" rotation="333.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="112" name="img_0112.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="462.25" cy="29.62" rx="16.17" ry="31.78" rotation="35.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="113" name="img_0113.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="284.00" cy="209.06" rx="16.51" ry="28.33" rotation="54.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="114" name="img_0114.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="296.39" cy="134.47" rx="17.23" ry="29.90" rotation="40.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="115" name="img_0115.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="193.50" cy="259.42" rx="15.04" ry="28.88" rotation="56.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="116" name="img_0116.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="211.64" cy="267.93" rx="14.75" ry="28.09" rotation="342.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="117" name="img_0117.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="307.08" cy="289.15" rx="38.99" ry="16.31" rotation="344.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="118" name="img_0118.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="218.36" cy="101.26" rx="37.26" ry="17.38" rotation="333.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="119" name="img_0119.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="59.73" cy="98.70" rx="36.44" ry="18.45" rotation="338.60" z_order="0">
+    </ellipse>
+  </image>
+  <image id="120" name="img_0120.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="257.71" cy="202.68" rx="35.95" ry="18.39" rotation="331.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="121" name="img_0121.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="332.16" cy="249.52" rx="37.12" ry="15.57" rotation="325.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="122" name="img_0122.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="334.24" cy="266.36" rx="37.05" ry="17.91" rotation="332.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="123" name="img_0123.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="330.55" cy="265.19" rx="16.00" ry="37.06" rotation="22.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="124" name="img_0124.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="304.74" cy="164.63" rx="37.94" ry="15.60" rotation="346.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="125" name="img_0125.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="301.47" cy="143.28" rx="15.25" ry="38.14" rotation="321.60" z_order="0">
+    </ellipse>
+  </image>
+  <image id="126" name="img_0126.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="286.39" cy="170.44" rx="16.47" ry="37.91" rotation="321.50" z_order="0">
+    </ellipse>
+  </image>
+  <image id="127" name="img_0127.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="170.46" cy="269.98" rx="16.97" ry="35.97" rotation="341.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="128" name="img_0128.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="302.75" cy="73.11" rx="17.30" ry="38.83" rotation="313.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="129" name="img_0129.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="378.32" cy="289.99" rx="9.46" ry="20.68" rotation="347.70" z_order="0">
+    </ellipse>
+  </image>
+  <image id="130" name="img_0130.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="382.03" cy="160.48" rx="9.85" ry="20.68" rotation="326.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="131" name="img_0131.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="440.74" cy="189.82" rx="9.40" ry="19.05" rotation="326.10" z_order="0">
+    </ellipse>
+  </image>
+  <image id="132" name="img_0132.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="434.16" cy="51.37" rx="20.07" ry="9.32" rotation="19.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="133" name="img_0133.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="228.39" cy="112.95" rx="19.25" ry="10.43" rotation="43.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="134" name="img_0134.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="135" name="img_0135.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="136" name="img_0136.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="137" name="img_0137.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="138" name="img_0138.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="139" name="img_0139.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="140" name="img_0140.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="141" name="img_0141.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="142" name="img_0142.jpg" subset="default" task_id="8" width="640" height="480">
+  </image>
+  <image id="143" name="img_0143.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="354.75" cy="195.35" rx="21.03" ry="9.18" rotation="28.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="144" name="img_0144.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="336.87" cy="271.90" rx="19.77" ry="8.13" rotation="50.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="145" name="img_0145.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="391.02" cy="38.24" rx="19.26" ry="9.77" rotation="27.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="146" name="img_0146.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="298.58" cy="119.18" rx="18.26" ry="8.77" rotation="46.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="147" name="img_0147.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="288.03" cy="200.23" rx="18.31" ry="8.95" rotation="56.70" z_order="0">
+    </ellipse>
+  </image>
+  <image id="148" name="img_0148.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="357.84" cy="93.52" rx="17.63" ry="9.84" rotation="31.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="149" name="img_0149.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="325.24" cy="202.27" rx="16.83" ry="9.23" rotation="50.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="150" name="img_0150.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="272.84" cy="258.58" rx="8.11" ry="17.28" rotation="341.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="151" name="img_0151.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="422.03" cy="198.41" rx="15.59" ry="8.39" rotation="50.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="152" name="img_0152.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="404.10" cy="26.04" rx="17.07" ry="10.19" rotation="19.70" z_order="0">
+    </ellipse>
+  </image>
+  <image id="153" name="img_0153.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="201.11" cy="33.00" rx="17.26" ry="9.37" rotation="39.50" z_order="0">
+    </ellipse>
+  </image>
+  <image id="154" name="img_0154.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="212.89" cy="169.25" rx="9.00" ry="17.62" rotation="332.10" z_order="0">
+    </ellipse>
+  </image>
+  <image id="155" name="img_0155.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="312.22" cy="188.48" rx="9.41" ry="17.07" rotation="341.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="156" name="img_0156.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="364.90" cy="239.51" rx="10.52" ry="16.59" rotation="343.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="157" name="img_0157.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="379.10" cy="57.09" rx="9.25" ry="16.71" rotation="319.50" z_order="0">
+    </ellipse>
+  </image>
+  <image id="158" name="img_0158.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="136.25" cy="34.80" rx="16.49" ry="9.16" rotation="37.60" z_order="0">
+    </ellipse>
+  </image>
+  <image id="159" name="img_0159.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="345.67" cy="133.06" rx="9.38" ry="16.11" rotation="328.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="160" name="img_0160.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="320.51" cy="43.82" rx="15.75" ry="8.30" rotation="31.60" z_order="0">
+    </ellipse>
+  </image>
+  <image id="161" name="img_0161.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="290.07" cy="155.58" rx="19.14" ry="9.06" rotation="50.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="162" name="img_0162.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="247.48" cy="120.98" rx="24.52" ry="57.82" rotation="5.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="163" name="img_0163.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="306.56" cy="226.66" rx="23.54" ry="58.34" rotation="358.60" z_order="0">
+    </ellipse>
+  </image>
+  <image id="164" name="img_0164.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="301.11" cy="354.46" rx="21.78" ry="53.54" z_order="0">
+    </ellipse>
+  </image>
+  <image id="165" name="img_0165.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="310.19" cy="193.83" rx="22.87" ry="58.86" rotation="343.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="166" name="img_0166.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="227.27" cy="272.71" rx="24.04" ry="56.71" rotation="350.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="167" name="img_0167.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="228.95" cy="106.41" rx="47.43" ry="25.89" rotation="312.10" z_order="0">
+    </ellipse>
+  </image>
+  <image id="168" name="img_0168.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="381.06" cy="344.05" rx="24.30" ry="47.01" rotation="46.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="169" name="img_0169.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="290.72" cy="163.87" rx="25.26" ry="49.49" rotation="40.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="170" name="img_0170.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="309.36" cy="240.87" rx="49.01" ry="23.28" rotation="314.70" z_order="0">
+    </ellipse>
+  </image>
+  <image id="171" name="img_0171.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="313.90" cy="237.58" rx="23.73" ry="47.23" rotation="38.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="172" name="img_0172.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="308.55" cy="241.48" rx="27.52" ry="55.94" rotation="38.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="173" name="img_0173.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="420.37" cy="188.53" rx="27.40" ry="62.27" rotation="24.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="174" name="img_0174.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="318.77" cy="191.01" rx="25.64" ry="57.11" rotation="29.10" z_order="0">
+    </ellipse>
+  </image>
+  <image id="175" name="img_0175.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="236.24" cy="45.96" rx="27.19" ry="60.30" rotation="22.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="176" name="img_0176.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="288.91" cy="198.47" rx="25.63" ry="56.92" rotation="31.50" z_order="0">
+    </ellipse>
+  </image>
+  <image id="177" name="img_0177.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="215.44" cy="93.00" rx="70.29" ry="28.57" rotation="35.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="178" name="img_0178.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="310.84" cy="140.22" rx="71.48" ry="26.20" rotation="37.30" z_order="0">
+    </ellipse>
+  </image>
+  <image id="179" name="img_0179.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="261.93" cy="206.39" rx="70.21" ry="27.33" rotation="40.50" z_order="0">
+    </ellipse>
+  </image>
+  <image id="180" name="img_0180.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="276.71" cy="243.89" rx="66.32" ry="28.85" rotation="41.60" z_order="0">
+    </ellipse>
+  </image>
+  <image id="181" name="img_0181.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="293.01" cy="260.14" rx="66.20" ry="27.46" rotation="43.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="182" name="img_0182.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="286.48" cy="259.75" rx="68.63" ry="26.65" rotation="40.10" z_order="0">
+    </ellipse>
+  </image>
+  <image id="183" name="img_0183.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="288.86" cy="260.63" rx="70.60" ry="26.08" rotation="36.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="184" name="img_0184.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="310.21" cy="284.71" rx="137.53" ry="54.91" rotation="350.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="185" name="img_0185.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="434.54" cy="194.27" rx="138.66" ry="52.93" z_order="0">
+    </ellipse>
+  </image>
+  <image id="186" name="img_0186.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="338.89" cy="197.55" rx="133.91" ry="52.12" rotation="6.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="187" name="img_0187.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="262.72" cy="105.05" rx="136.82" ry="54.51" rotation="6.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="188" name="img_0188.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="354.61" cy="183.28" rx="133.45" ry="54.85" rotation="7.10" z_order="0">
+    </ellipse>
+  </image>
+  <image id="189" name="img_0189.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="296.49" cy="242.60" rx="105.46" ry="51.93" rotation="326.10" z_order="0">
+    </ellipse>
+  </image>
+  <image id="190" name="img_0190.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="347.61" cy="330.00" rx="105.79" ry="54.35" z_order="0">
+    </ellipse>
+  </image>
+  <image id="191" name="img_0191.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="361.55" cy="265.29" rx="106.70" ry="55.71" z_order="0">
+    </ellipse>
+  </image>
+  <image id="192" name="img_0192.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="361.71" cy="147.54" rx="107.14" ry="49.85" rotation="348.00" z_order="0">
+    </ellipse>
+  </image>
+  <image id="193" name="img_0193.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="381.30" cy="86.93" rx="108.31" ry="56.80" rotation="339.40" z_order="0">
+    </ellipse>
+  </image>
+  <image id="194" name="img_0194.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="177.09" cy="98.80" rx="105.81" ry="53.95" z_order="0">
+    </ellipse>
+  </image>
+  <image id="195" name="img_0195.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="245.83" cy="279.60" rx="67.71" ry="32.14" rotation="339.50" z_order="0">
+    </ellipse>
+  </image>
+  <image id="196" name="img_0196.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="233.71" cy="306.88" rx="67.53" ry="34.97" rotation="319.80" z_order="0">
+    </ellipse>
+  </image>
+  <image id="197" name="img_0197.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="236.83" cy="384.85" rx="67.91" ry="35.02" rotation="332.60" z_order="0">
+    </ellipse>
+  </image>
+  <image id="198" name="img_0198.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="430.74" cy="358.97" rx="72.79" ry="34.82" rotation="347.20" z_order="0">
+    </ellipse>
+  </image>
+  <image id="199" name="img_0199.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="496.32" cy="275.48" rx="71.67" ry="33.90" rotation="350.90" z_order="0">
+    </ellipse>
+  </image>
+  <image id="200" name="img_0200.jpg" subset="default" task_id="8" width="640" height="480">
+    <ellipse label="ファントム" source="manual" occluded="0" cx="242.80" cy="120.80" rx="33.81" ry="66.51" rotation="32.70" z_order="0">
     </ellipse>
   </image>
 </annotations>
